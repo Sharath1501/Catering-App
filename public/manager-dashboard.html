@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manager Dashboard | Campus Catering</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="/manager-dashboard.html" class="nav-brand">Campus Catering</a>
+    <div class="nav-items">
+      <span id="userEmail"></span>
+      <a href="#" id="logoutBtn">Logout</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="dashboard-header">
+      <h1>Post New Job</h1>
+    </div>
+
+    <div class="card">
+      <form id="postJobForm">
+        <div class="form-group">
+          <label for="jobTitle">Job Title</label>
+          <input type="text" id="jobTitle" required>
+        </div>
+        <div class="form-group">
+          <label for="jobDate">Date</label>
+          <input type="date" id="jobDate" required>
+        </div>
+        <div class="form-group">
+          <label for="jobTime">Time</label>
+          <input type="time" id="jobTime" required>
+        </div>
+        <div class="form-group">
+          <label for="jobPay">Pay (₹)</label>
+          <input type="number" id="jobPay" required>
+        </div>
+        <div class="form-group">
+          <label for="jobLocation">Location</label>
+          <input type="text" id="jobLocation" required>
+        </div>
+        <button type="submit" class="btn">Post Job</button>
+      </form>
+    </div>
+
+    <div class="dashboard-header">
+      <h1>Posted Jobs</h1>
+    </div>
+
+    <div id="postedJobs">
+      <!-- Jobs will be loaded here dynamically -->
+    </div>
+  </div>
+
+  <script src="/js/manager.js"></script>
+</body>
+</html>

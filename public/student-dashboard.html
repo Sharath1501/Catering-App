@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard | Campus Catering</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="/student-dashboard.html" class="nav-brand">Campus Catering</a>
+    <div class="nav-items">
+      <span id="userEmail"></span>
+      <a href="#" id="logoutBtn">Logout</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="dashboard-header">
+      <h1>Available Catering Jobs</h1>
+    </div>
+
+    <div id="jobsList">
+      <!-- Jobs will be loaded here dynamically -->
+    </div>
+
+    <div class="dashboard-header">
+      <h2>My Accepted Jobs</h2>
+    </div>
+
+    <div id="acceptedJobs">
+      <!-- Accepted jobs will appear here -->
+    </div>
+  </div>
+
+  <script src="/js/student.js"></script>
+</body>
+</html>
